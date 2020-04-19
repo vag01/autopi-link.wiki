@@ -26,7 +26,7 @@ After this you must go in **Jobs** (in **AutoPi** -> **Advanced** -> **Jobs**).
 * * **Metadata**: leave empty
 * * **Args**: leave empty
 * * **Kwargs**: 
-* * * token="--put-you-abrp-toke-here--" (this is a code that you obtain from ABRP when you register your account)
+* * * token="--put-your-abrp-toke-here--" (this is a code that you obtain from ABRP when you register your account)
 * * * car_model="hyundai:kona:19:64:other" (this depends on your car model, this example is for a Hyundai Kona 64kW of 2019)
 * * **Returner**: Cloud
 
