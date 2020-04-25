@@ -24,10 +24,10 @@ After this you must go in **Jobs** (in **AutoPi** -> **Advanced** -> **Jobs**).
 * * **Function**: my_abrp_iternio.tlm (this is the name that we gave previously to that custom code record, with ".tlm" at the end)
 * **Arguments**:
 * * **Metadata**: leave empty
-* * **Args**: leave empty
-* * **Kwargs**: 
-* * * token="--_put-your-abrp-token-here_--" (this is a code that you obtain from ABRP when you register your account)
-* * * car_model="hyundai:kona:19:64:other" (this depends on your car model, this example is for a Hyundai Kona 64kW of 2019)
+* * **Args**:
+* * * token=put-your-abrp-token-here (this is a code that you obtain from ABRP when you register your account)
+* * * car_model=hyundai:kona:19:64:other (this depends on your car model, this example is for a Hyundai Kona 64kW of 2019)
+* * **Kwargs**:  leave empty
 * * **Returner**: Cloud
 
 After that click on **Save** and then on **Sync** to synchronize your changes with the AutoPi (this may take some time, as your AutoPi dongle must be on-line in order to complete.
